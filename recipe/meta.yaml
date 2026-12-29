@@ -1,6 +1,6 @@
 {% set name = "pybase64" %}
-{% set version = "1.5.2" %}
-{% set sha256 = "e7bc140306325a61cb7bd18b78fbf800df6aecaa9928023b7f7425b680a7601e" %}
+{% set version = "1.6.0" %}
+{% set sha256 = "5c2afd062b9c29c29df36a99a9431a691a7012e2f9668a5f6670b5f07471bee3" %}
 
 package:
   name: {{ name|lower }}
